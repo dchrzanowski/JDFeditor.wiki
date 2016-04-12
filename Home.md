@@ -1,3 +1,5 @@
+# Welcome to the JDFeditor wiki
+###[JDFeditor Manual](https://sourceforge.net/p/jdfeditor/wiki/Manual/)
 ### JDFeditor
 GUI application for editing database files,
 specifically designed for the new JDF file format.
