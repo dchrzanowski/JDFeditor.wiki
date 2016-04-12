@@ -1,13 +1,17 @@
 # Welcome to the JDFeditor wiki
-###[JDFeditor Manual](https://sourceforge.net/p/jdfeditor/wiki/Manual/)
 ### JDFeditor
 GUI application for editing database files,
+
 specifically designed for the new JDF file format.
+
 (J)son(D)atabase(F)ormat
 
 Copyright (C) 2016 Damian Chrzanowski
+
 License : GNU Public License v3
+
 Check out my website at: http://damianch.eu.pn/
+
 
 ### Overview:
 The purpose is to be a cross-platform, quick and simple database manager.
