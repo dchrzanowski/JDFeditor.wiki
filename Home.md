@@ -1,10 +1,8 @@
 # Welcome to the JDFeditor wiki
 ### JDFeditor
-GUI application for editing database files,  
-
-specifically designed for the new JDF file format.  
-
-(J)son(D)atabase(F)ormat  
+GUI application for editing database files,<br>
+specifically designed for the new JDF file format.
+(J)son(D)atabase(F)ormat
 
 
 Copyright (C) 2016 Damian Chrzanowski
