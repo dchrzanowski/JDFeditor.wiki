@@ -1,6 +1,6 @@
 # Welcome to the JDFeditor wiki
 ###[JDFeditor Manual](https://github.com/Grimscythe1983/JDFeditor/wiki/Manual)
-### JDFeditor
+### JDFeditor v 1.1
 GUI application for editing database files,<br>
 specifically designed for the new JDF file format.<br>
 (J)son(D)atabase(F)ormat<br>
@@ -72,12 +72,11 @@ Then just launch jdf_editor.py
 * export/import sqlite
 * export/import xml
 * export/import csv
-* export html
 
 
 #### Known Issues:
 * On linux, columns do not resize if there is a horizontal bar on the bottom of the window, this is a bug filed some time ago to Gnome....
-* Searching rows by typing them in the database view posts errors, harmless but annoying.(fix in 1.01)
+* Searching rows by typing them in the database view posts errors, harmless but annoying.(fix in 1.2)
 * Focus is lost when right clicking on a cell with a float or integer value
 
 
