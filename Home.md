@@ -1,6 +1,6 @@
 # Welcome to the JDFeditor wiki
 ###[JDFeditor Manual](https://github.com/Grimscythe1983/JDFeditor/wiki/Manual)
-### JDFeditor v 1.1
+### JDFeditor v 1.2
 GUI application for editing database files,<br>
 specifically designed for the new JDF file format.<br>
 (J)son(D)atabase(F)ormat<br>
@@ -81,7 +81,10 @@ Then just launch jdf_editor.py
 
 
 #### Change Log:
-
+* version 1.2
+    * fixed an incorrect shebang information
+* version 1.1
+    * added export html option, under the file menu section
 * version 1.0
     * final release version
 
